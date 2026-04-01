@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | RRM Holidays</title>
+  <meta name="description" content="Discover our story and why we are South India's trusted travel partner.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="main.css">
+  <script src="js/imgReliability.js"></script>
+</head>
+<body class="page-transition min-h-screen flex flex-col">
+  
+  <div id="navbar-root"></div>
+  <main class="flex-grow">
+
+    <!-- Section 1: Hero -->
+    <div id="about-hero-root"></div>
+
+    <!-- Section 2: About Content -->
+    <section class="py-20 md:py-28 bg-[var(--bg)]">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center fade-up">
+        <div class="grid grid-cols-2 gap-4 h-[400px] md:h-[600px]">
+          <!-- Image 1 -->
+          <div class="relative group overflow-hidden rounded-3xl shadow-xl bg-dest-munnar h-full">
+            <img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=1000&q=80" 
+                 alt="Munnar Landscape" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                 onerror="this.src='https://loremflickr.com/600/800/munnar';">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+          </div>
+          <!-- Image 2 -->
+          <div class="relative group overflow-hidden rounded-3xl shadow-xl bg-dest-vibrant h-full mt-8 md:mt-12">
+            <img src="https://images.unsplash.com/photo-1581403061614-b816002c9183?auto=format&fit=crop&w=1000&q=80" 
+                 alt="Hampi Heritage" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                 onerror="this.src='https://loremflickr.com/600/600/hampi';">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+          </div>
+        </div>
+        <div>
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold font-heading text-[var(--primary)] mb-6 leading-tight">Your Trusted Travel Partner in South India</h2>
+          <p class="text-[var(--text-light)] text-base md:text-lg mb-8 leading-relaxed">
+            With over a decade of experience, we specialize in creating personalized travel experiences that capture the true essence of South India. From the misty tea gardens of Munnar to the ancient ruins of Hampi, we ensure every mile of your journey is comfortable, safe, and memorable.
+          </p>
+          <p class="text-gray-700 font-medium mb-8 leading-relaxed text-sm md:text-base">
+            From the serene backwaters of Alleppey to the majestic ruins of Hampi, our mission is to transform your travel dreams into tangible, unforgettable memories. We pride ourselves on custom-crafted itineraries, transparent pricing, and unparalleled local support.
+          </p>
+          <div class="grid grid-cols-2 gap-6 pt-6 border-t border-gray-200">
+             <div>
+                <h4 class="font-bold font-heading text-[var(--accent)] text-xl mb-1">Our Mission</h4>
+                <p class="text-sm text-gray-600">To deliver extraordinary South India experiences matching personal styles.</p>
+             </div>
+             <div>
+                <h4 class="font-bold font-heading text-[var(--primary)] text-xl mb-1">Our Vision</h4>
+                <p class="text-sm text-gray-600">To be the most trusted and innovative travel partner in the region.</p>
+             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Why Choose Us (reused from Home) -->
+    <section class="py-24 bg-white border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 fade-up">
+           <h2 class="text-4xl md:text-5xl font-bold font-heading text-[var(--primary)] mb-4">Why Choose Us</h2>
+           <p class="text-[var(--text-light)] text-lg">Your satisfaction and safety is our ultimate priority</p>
+        </div>
+        <div id="about-features-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+           <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Our Process -->
+    <section class="py-24 bg-[var(--bg)] overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <div class="mb-16 fade-up">
+           <h2 class="text-4xl md:text-5xl font-bold font-heading text-[var(--primary)] mb-4">How It Works</h2>
+           <p class="text-[var(--text-light)] text-lg">Simple steps to your perfect vacation</p>
+        </div>
+
+        <div class="relative max-w-5xl mx-auto">
+          <!-- Desktop line -->
+          <div class="hidden md:block absolute top-[44px] left-20 right-20 h-0.5 bg-gray-200 z-0"></div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-4 relative z-10">
+            <!-- Step 1 -->
+            <div class="flex flex-col items-center fade-up group">
+              <div class="w-20 h-20 rounded-2xl bg-white border border-gray-100 shadow-sm flex items-center justify-center mb-6 relative group-hover:bg-[var(--accent)] transition-all duration-300">
+                <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-[var(--primary)] text-white text-xs font-bold flex items-center justify-center">1</span>
+                <svg class="w-8 h-8 text-[var(--primary)] group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+              </div>
+              <h4 class="text-xl font-bold font-heading text-[var(--primary)] mb-2">Plan</h4>
+              <p class="text-sm text-[var(--text-light)]">Share your travel dreams with us.</p>
+            </div>
+            <!-- Step 2 -->
+            <div class="flex flex-col items-center fade-up group" style="transition-delay: 100ms">
+              <div class="w-20 h-20 rounded-2xl bg-white border border-gray-100 shadow-sm flex items-center justify-center mb-6 relative group-hover:bg-[var(--accent)] transition-all duration-300">
+                <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-[var(--primary)] text-white text-xs font-bold flex items-center justify-center">2</span>
+                <svg class="w-8 h-8 text-[var(--primary)] group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+              </div>
+              <h4 class="text-xl font-bold font-heading text-[var(--primary)] mb-2">Book</h4>
+              <p class="text-sm text-[var(--text-light)]">Confirm your custom itinerary.</p>
+            </div>
+             <!-- Step 3 -->
+            <div class="flex flex-col items-center fade-up group" style="transition-delay: 200ms">
+              <div class="w-20 h-20 rounded-2xl bg-white border border-gray-100 shadow-sm flex items-center justify-center mb-6 relative group-hover:bg-[var(--accent)] transition-all duration-300">
+                <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-[var(--primary)] text-white text-xs font-bold flex items-center justify-center">3</span>
+                <svg class="w-8 h-8 text-[var(--primary)] group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+              </div>
+              <h4 class="text-xl font-bold font-heading text-[var(--primary)] mb-2">Travel</h4>
+              <p class="text-sm text-[var(--text-light)]">Explore with zero stress.</p>
+            </div>
+             <!-- Step 4 -->
+            <div class="flex flex-col items-center fade-up group" style="transition-delay: 300ms">
+              <div class="w-20 h-20 rounded-2xl bg-white border border-gray-100 shadow-sm flex items-center justify-center mb-6 relative group-hover:bg-[var(--accent)] transition-all duration-300">
+                <span class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-[var(--primary)] text-white text-xs font-bold flex items-center justify-center">4</span>
+                <svg class="w-8 h-8 text-[var(--primary)] group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+              </div>
+              <h4 class="text-xl font-bold font-heading text-[var(--primary)] mb-2">Memories</h4>
+              <p class="text-sm text-[var(--text-light)]">Cherish moments forever.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Stats -->
+    <section class="py-20 bg-[var(--primary)]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div id="stats-grid" class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-white/10">
+           <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: CTA Banner -->
+     <section class="py-32 relative overflow-hidden flex flex-col items-center justify-center text-center">
+         <img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=1600&q=80" 
+              class="absolute inset-0 w-full h-full object-cover -z-10" 
+              alt="Ready to Explore RRM"
+              onerror="this.src='https://loremflickr.com/1600/900/nature'">
+        <div class="absolute inset-0 bg-black/50 -z-10"></div>
+       
+       <div class="max-w-3xl px-6 relative z-10 fade-up">
+         <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold font-heading text-white mb-6">Ready to Explore South India?</h2>
+         <p class="text-xl text-white/90 mb-12 max-w-2xl mx-auto">Let us craft your next unforgettable adventure with expertise and care.</p>
+         <div id="about-cta-btn"></div>
+       </div>
+    </section>
+
+  </main>
+  
+  <div id="footer-root"></div>
+
+  <!-- Scripts -->
+  <script src="components/navbar.js?v=6"></script>
+  <script src="components/footer.js?v=6"></script>
+  <script src="components/button.js?v=6"></script>
+  <script src="components/heroSection.js?v=6"></script>
+  <script src="components/featureCard.js?v=6"></script>
+  <script src="components/statCounter.js?v=6"></script>
+  <script src="components/whatsappButton.js?v=6"></script>
+  <script src="main.js?v=6"></script>
+  <script src="about-init.js?v=6"></script>
+</body>
+</html>

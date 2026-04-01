@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karnataka Tour Packages | RRM Holidays</title>
+  <meta name="description" content="Palaces, wildlife & coffee estates await in Karnataka">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="main.css">
+  <script src="js/imgReliability.js"></script>
+</head>
+<body class="page-transition min-h-screen flex flex-col">
+  <div id="category-state-data" data-state="karnataka" class="hidden"></div>
+  <div id="navbar-root"></div>
+  <main class="flex-grow">
+
+    <!-- Hero -->
+    <section class="relative w-full h-[60vh] md:h-[80vh] flex items-center justify-center overflow-hidden">
+      <!-- Dark overlay -->
+      <div class="absolute inset-0 bg-[#0F172A] opacity-55 z-10"></div>
+      <!-- Background Image -->
+      <img src="https://images.unsplash.com/photo-1600100397608-f010f41cb8ea?w=1600&q=80" alt="Karnataka" class="absolute inset-0 w-full h-full object-cover z-0" loading="eager" onerror="this.src='https://loremflickr.com/1600/900/nature_karnataka'; this.onerror=null;" />
+      
+      <!-- Content -->
+      <div class="relative z-20 text-center px-4 max-w-4xl mx-auto fade-up visible">
+        <h1 class="font-heading text-white text-4xl md:text-6xl font-bold mb-4 drop-shadow-md">Karnataka Tour Packages</h1>
+        <p class="font-body text-white/90 text-lg md:text-xl drop-shadow-sm">Palaces, wildlife & coffee estates await</p>
+      </div>
+    </section>
+
+    <!-- Grid -->
+    <section class="py-20 bg-[var(--bg)] min-h-[500px]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div id="category-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+           <!-- Populated by JS -->
+           <div class="h-64 flex items-center justify-center col-span-full">
+             <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-[var(--accent)]"></div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
+  <div id="booking-modal-root"></div>
+  <div id="footer-root"></div>
+
+  <!-- Scripts -->
+  <script src="data/tourPackages.js?v=6"></script>
+  <script src="components/navbar.js?v=6"></script>
+  <script src="components/footer.js?v=6"></script>
+  <script src="components/button.js?v=6"></script>
+  <script src="components/tourCard.js?v=6"></script>
+  <script src="components/bookingModal.js?v=6"></script>
+  <script src="components/whatsappButton.js?v=6"></script>
+  <script src="main.js?v=6"></script>
+  <script src="category-init.js?v=6"></script>
+</body>
+</html>
+

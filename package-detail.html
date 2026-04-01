@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Package Details | RRM Holidays</title>
+  <meta name="description" content="Detailed itinerary and booking details for your perfect South India getaway.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="main.css">
+  <script src="js/imgReliability.js"></script>
+</head>
+<body class="page-transition min-h-screen flex flex-col bg-[var(--bg)]">
+  <div id="navbar-root"></div>
+  <main class="flex-grow">
+
+    <!-- Hero dynamically loaded -->
+    <div id="detail-hero-root"></div>
+
+    <section class="py-20 md:py-24">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12">
+        
+        <!-- Left Column: Itinerary & Details -->
+        <div class="lg:col-span-2">
+          
+          <!-- Duration Selector -->
+          <div class="mb-10">
+            <h3 class="text-2xl font-bold font-heading text-[var(--primary)] mb-4">Select Duration</h3>
+            <div id="duration-tabs" class="flex flex-wrap gap-3">
+               <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Itinerary -->
+          <div class="mb-12">
+            <h3 class="text-2xl font-bold font-heading text-[var(--primary)] mb-6">Day-wise Itinerary</h3>
+            <div id="itinerary-content" class="relative before:absolute before:inset-0 before:ml-[3.5rem] before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-300 before:to-transparent">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Inclusions & Exclusions -->
+          <div class="mb-12 pt-8 border-t border-gray-200">
+            <h3 class="text-2xl font-bold font-heading text-[var(--primary)] mb-8">What's Included & Excluded</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 fade-up">
+                <h4 class="text-lg font-bold text-green-700 mb-4 flex items-center gap-2"><span class="text-2xl">✅</span> Inclusions</h4>
+                <ul id="pkg-inclusions" class="space-y-3"></ul>
+              </div>
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 fade-up" style="transition-delay:100ms">
+                <h4 class="text-lg font-bold text-red-700 mb-4 flex items-center gap-2"><span class="text-2xl">❌</span> Exclusions</h4>
+                <ul id="pkg-exclusions" class="space-y-3"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Travel Essentials -->
+          <div class="mb-12 pt-8 border-t border-gray-200">
+            <h3 class="text-2xl font-bold font-heading text-[var(--primary)] mb-8">Travel Essentials</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="bg-blue-50 p-6 rounded-2xl border border-blue-100 fade-up">
+                <h4 class="text-lg font-bold text-blue-800 mb-4 flex items-center gap-2"><span class="text-2xl">🎒</span> What to Carry</h4>
+                <ul id="pkg-carry" class="space-y-3"></ul>
+              </div>
+              <div class="bg-gray-50 p-6 rounded-2xl border border-gray-200 fade-up" style="transition-delay:100ms">
+                <h4 class="text-lg font-bold text-gray-700 mb-4 flex items-center gap-2"><span class="text-2xl">🚫</span> What NOT to Carry</h4>
+                <ul id="pkg-not-carry" class="space-y-3"></ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Sticky Form -->
+        <div class="lg:col-span-1 relative">
+          <div class="sticky top-28 fade-up">
+             <div id="custom-form-root"></div>
+             <!-- Contact CTA below form -->
+             <div class="mt-6 p-6 bg-[var(--primary)] text-white rounded-2xl text-center shadow-lg">
+                <p class="text-sm text-white/80 mb-2">Need immediate assistance?</p>
+                <p class="font-bold text-xl mb-4 text-[var(--accent)]">Call us: +91 90000 00000</p>
+                <div id="contact-cta"></div>
+             </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  
+  <div id="booking-modal-root"></div>
+  <div id="footer-root"></div>
+
+  <!-- Scripts: Load data FIRST, then components, then init -->
+  <script src="data/tourPackages.js?v=6"></script>
+  <script src="components/navbar.js?v=6"></script>
+  <script src="components/footer.js?v=6"></script>
+  <script src="components/button.js?v=6"></script>
+  <script src="components/heroSection.js?v=6"></script>
+  <script src="components/customPackageForm.js?v=6"></script>
+  <script src="components/bookingModal.js?v=6"></script>
+  <script src="components/whatsappButton.js?v=6"></script>
+  <script src="main.js?v=6"></script>
+  <script src="detail-init.js?v=6"></script>
+</body>
+</html>

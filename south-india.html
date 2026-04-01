@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>South India Packages | RRM Holidays</title>
+  <meta name="description" content="Explore our premium South India holiday packages. From Kerala backwaters to Hampi heritage.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="main.css">
+  <script src="js/imgReliability.js"></script>
+</head>
+<body class="page-transition min-h-screen flex flex-col">
+  
+  <div id="navbar-root"></div>
+  <main class="flex-grow">
+
+    <!-- Hero -->
+    <div id="packages-hero-root"></div>
+
+    <!-- Filter & Grid -->
+    <section class="py-20 bg-[var(--bg)] min-h-[500px]">
+      <div class="max-w-7xl mx-auto px-6">
+        
+        <!-- Filter Bar -->
+        <div id="package-filters" class="flex flex-wrap items-center justify-center gap-4 mb-16 fade-up">
+          <button data-filter="all" class="px-6 py-2.5 rounded-full font-bold transition-all shadow-sm border border-gray-100 bg-[var(--accent)] text-white hover:scale-105">All</button>
+          <button data-filter="karnataka" class="px-6 py-2.5 rounded-full font-medium transition-all shadow-sm border border-gray-100 bg-white text-[var(--text-light)] hover:scale-105 hover:border-[var(--accent)]">Karnataka</button>
+          <button data-filter="kerala" class="px-6 py-2.5 rounded-full font-medium transition-all shadow-sm border border-gray-100 bg-white text-[var(--text-light)] hover:scale-105 hover:border-[var(--accent)]">Kerala</button>
+          <button data-filter="tamilnadu" class="px-6 py-2.5 rounded-full font-medium transition-all shadow-sm border border-gray-100 bg-white text-[var(--text-light)] hover:scale-105 hover:border-[var(--accent)]">Tamil Nadu</button>
+        </div>
+
+        <!-- Grid -->
+        <div id="all-packages-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+           <!-- Populated by JS -->
+           <div class="h-64 flex items-center justify-center col-span-full">
+             <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-[var(--accent)]"></div>
+           </div>
+        </div>
+        
+      </div>
+    </section>
+
+  </main>
+  
+  <div id="booking-modal-root"></div>
+  <div id="footer-root"></div>
+
+  <!-- Scripts -->
+  <script src="data/tourPackages.js?v=6"></script>
+  <script src="components/navbar.js?v=6"></script>
+  <script src="components/footer.js?v=6"></script>
+  <script src="components/button.js?v=6"></script>
+  <script src="components/heroSection.js?v=6"></script>
+  <script src="components/tourCard.js?v=6"></script>
+  <script src="components/bookingModal.js?v=6"></script>
+  <script src="components/whatsappButton.js?v=6"></script>
+  <script src="main.js?v=6"></script>
+  <script src="packages-init.js?v=6"></script>
+</body>
+</html>

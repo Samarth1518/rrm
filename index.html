@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RRM Holidays | Exploring South India's Beautiful Destinations</title>
+  <meta name="description" content="Crafting unforgettable journeys across God's Own Country and beyond. Premium South India tour packages.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="main.css">
+  <script src="js/imgReliability.js"></script>
+</head>
+<body class="page-transition min-h-screen flex flex-col">
+  
+  <div id="navbar-root"></div>
+
+  <main class="flex-grow">
+    <!-- Section 1: Hero Slider -->
+    <section id="hero-section" class="relative w-full h-[100vh] flex items-center justify-center overflow-hidden bg-navy-gradient">
+      <!-- Dark overlay -->
+      <div class="absolute inset-0 bg-[#0F172A] opacity-55 z-20 transition-opacity duration-1000"></div>
+      
+      <!-- Background Layers Container for Slideshow -->
+      <div id="hero-layers" class="absolute inset-0 z-0">
+        <!-- Slides will be injected by home-init.js (Verified 5 UNIQUE Nature Images) -->
+        <img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=1600&q=80" alt="Home Hero" class="absolute inset-0 w-full h-full object-cover opacity-100" onerror="this.src='https://loremflickr.com/1600/900/nature'">
+      </div>
+      
+      <!-- Content -->
+      <div class="relative z-30 text-center px-4 max-w-5xl mx-auto fade-up visible">
+        <h1 class="font-heading text-white text-3xl sm:text-5xl md:text-7xl font-bold mb-6 drop-shadow-lg leading-tight">Exploring South India's<br/>Beautiful Destinations</h1>
+        <p class="font-body text-white/90 text-lg md:text-xl font-medium drop-shadow-md mb-10 max-w-2xl mx-auto">Crafting unforgettable journeys across God's Own Country and beyond</p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <a href="south-india.html" class="inline-flex items-center justify-center transition-all w-full sm:w-auto bg-gradient-to-br from-[#FB923C] to-[#F97316] text-white rounded-xl px-8 py-4 hover:scale-[1.03] shadow-lg font-medium text-lg">Explore Packages</a>
+          <a href="https://wa.me/919000000000" class="inline-flex items-center justify-center transition-all w-full sm:w-auto border-2 border-white text-white rounded-xl px-8 py-4 hover:bg-white hover:text-[var(--text-dark)] font-medium text-lg shadow-lg">Chat with Us</a>
+        </div>
+      </div>
+
+      <!-- Slider Dots -->
+      <div id="hero-dots" class="absolute bottom-10 left-1/2 -translate-x-1/2 z-40 flex gap-3"></div>
+    </section>
+
+    <!-- Section 2: Welcome (About RRM Holidays) -->
+    <section class="py-20 md:py-32 relative overflow-hidden">
+      <!-- High-Visibility Nature Background (Simple Parallax) -->
+      <div class="absolute inset-0 z-0 bg-fixed bg-cover bg-center" 
+           style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');">
+        <!-- Balanced overlay to ensure the image is CLEARLY visible -->
+        <div class="absolute inset-0 bg-black/30"></div>
+      </div>
+      <!-- Decorative Top Gradient (Seamless blend) -->
+      <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-white to-transparent opacity-80"></div>
+      
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+        <div class="fade-up pt-10 md:pt-0">
+          <span class="text-[var(--accent)] font-bold tracking-widest uppercase text-sm mb-4 block">About RRM Holidays</span>
+          <h2 class="text-4xl md:text-5xl font-bold font-heading text-white mb-6 leading-tight drop-shadow-md">Your Trusted Travel Partner in South India</h2>
+          <p class="text-white/90 text-lg mb-8 leading-relaxed font-medium">
+            With over a decade of experience, we specialize in creating personalized travel experiences that capture the true essence of South India. From the misty tea gardens of Munnar to the ancient ruins of Hampi, we ensure every mile of your journey is comfortable, safe, and memorable.
+          </p>
+          <div class="grid grid-cols-2 gap-6">
+            <div class="stat-counter" data-target="15000">
+              <span class="text-3xl font-bold text-[var(--accent)] font-heading"><span class="stat-number" data-target="15000">0</span>+</span>
+              <p class="text-sm text-white/80">Happy Travelers</p>
+            </div>
+            <div class="stat-counter" data-target="150">
+              <span class="text-3xl font-bold text-[var(--accent)] font-heading"><span class="stat-number" data-target="150">0</span>+</span>
+              <p class="text-sm text-white/80">Tour Routes</p>
+            </div>
+          </div>
+          <div class="mt-8">
+            <a href="about.html" class="inline-flex items-center gap-2 group text-[var(--accent)] font-bold text-lg hover:translate-x-1 transition-all duration-300">
+              Know more
+              <svg class="w-5 h-5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+            </a>
+          </div>
+        </div>
+        <!-- Dynamic Collage Grid -->
+        <div class="relative h-[400px] md:h-[500px] flex items-center justify-center">
+          <!-- Image 1: Munnar (Large / Top Left) -->
+          <div class="absolute top-0 left-0 w-[65%] h-[80%] z-10 transition-all duration-500 hover:z-30 hover:scale-[1.02]">
+            <div class="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-dest-munnar group">
+              <img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=1000&q=80" 
+                   alt="Munnar Hills" 
+                   class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                   onerror="this.src='https://loremflickr.com/600/800/munnar';">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </div>
+          </div>
+          
+          <!-- Image 2: Alleppey (Balanced / Bottom Right) -->
+          <div class="absolute bottom-0 right-0 w-[65%] h-[70%] z-20 transition-all duration-500 hover:z-30 hover:scale-[1.02]">
+            <div class="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-dest-vibrant group">
+              <img src="https://images.unsplash.com/photo-1593693428517-aa63c2242136?auto=format&fit=crop&w=1000&q=80" 
+                   alt="Alleppey Houseboat" 
+                   class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                   onerror="this.src='https://loremflickr.com/600/600/alleppey';">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Popular Destinations -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 fade-up">
+           <h2 class="text-4xl md:text-5xl font-bold font-heading text-[var(--primary)] mb-4">Popular Destinations</h2>
+           <p class="text-[var(--text-light)] text-lg">Explore the most loved locations across the southern peninsula</p>
+        </div>
+        
+        <div class="flex overflow-x-auto pb-8 md:grid md:grid-cols-3 lg:grid-cols-4 gap-6 no-scrollbar" style="-webkit-overflow-scrolling: touch;">
+           <!-- Dest 1 -->
+            <a href="south-india.html" class="rrm-card group relative h-80 min-w-[260px] md:min-w-0 flex-shrink-0 block fade-up bg-dest-munnar">
+              <img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="Munnar" onerror="this.src='https://loremflickr.com/600/800/munnar_hills'; this.parentElement.classList.add('bg-dest-munnar')">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 text-white">
+                <h3 class="text-2xl font-bold font-heading">Munnar</h3>
+              </div>
+            </a>
+            <!-- Dest 2 -->
+            <a href="south-india.html" class="rrm-card group relative h-80 min-w-[260px] md:min-w-0 flex-shrink-0 block fade-up bg-dest-ooty">
+              <img src="https://images.unsplash.com/photo-1585250328906-8b9a17585da8?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="Ooty" onerror="this.src='https://loremflickr.com/600/800/ooty_hills'; this.parentElement.classList.add('bg-dest-ooty')">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 text-white">
+                <h3 class="text-2xl font-bold font-heading">Ooty</h3>
+              </div>
+            </a>
+            <!-- Dest 3 -->
+            <a href="south-india.html" class="rrm-card group relative h-80 min-w-[260px] md:min-w-0 flex-shrink-0 block fade-up bg-dest-coorg">
+              <img src="https://images.unsplash.com/photo-1596700021671-897b20eb38eb?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="Coorg" onerror="this.src='https://loremflickr.com/600/800/coorg_hills'; this.parentElement.classList.add('bg-dest-coorg')">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 text-white">
+                <h3 class="text-2xl font-bold font-heading">Coorg</h3>
+              </div>
+            </a>
+            <!-- Dest 4 -->
+            <a href="south-india.html" class="rrm-card group relative h-80 min-w-[260px] md:min-w-0 flex-shrink-0 block fade-up hidden lg:block bg-dest-hampi">
+              <img src="https://images.unsplash.com/photo-1590050752117-238cb0612b1b?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="Mysore" onerror="this.src='https://loremflickr.com/600/800/mysore_palace'; this.parentElement.classList.add('bg-dest-hampi')">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-6 left-6 text-white">
+                <h3 class="text-2xl font-bold font-heading">Mysore</h3>
+              </div>
+            </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Featured Packages -->
+    <section class="py-24 bg-gray-50 relative overflow-hidden">
+      <!-- Background Parallax Image -->
+      <div class="absolute inset-0 z-0 opacity-10 overflow-hidden">
+         <img src="https://images.unsplash.com/photo-1549487961-46bbced9ea96?auto=format&fit=crop&w=1600&q=80" 
+              class="parallax-bg w-full min-h-[140%] object-cover" data-speed="0.05" alt="Bg Decor" onerror="this.style.display='none'">
+      </div>
+      
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 fade-up">
+          <div class="max-w-2xl">
+            <h2 class="text-4xl md:text-5xl font-bold font-heading text-[var(--primary)] mb-4">Unmissable Journeys</h2>
+            <p class="text-[var(--text-light)] text-lg">Hand-picked travel packages for an unforgettable experience</p>
+          </div>
+          <div class="hidden md:block">
+            <a href="south-india.html" class="text-[var(--accent)] font-bold flex items-center gap-2 group">
+              View All Packages <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+          </div>
+        </div>
+        
+        <div id="featured-tours-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Why Choose Us -->
+    <section class="py-24 bg-white relative">
+      <div class="absolute inset-0 z-0 opacity-40" style="background-image: radial-gradient(#F97316 1px, transparent 1px); background-size: 30px 30px;"></div>
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-16 fade-up">
+           <h2 class="text-4xl md:text-5xl font-bold font-heading text-[var(--primary)] mb-4">Why Choose RRM Holidays</h2>
+           <p class="text-[var(--text-light)] text-lg">Your satisfaction and safety is our ultimate priority</p>
+        </div>
+        <div id="features-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+           <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Testimonials -->
+    <section class="py-24 bg-[var(--primary)] relative overflow-hidden">
+      <!-- Decor -->
+      <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-white/5 blur-3xl"></div>
+      <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-[var(--accent)]/10 blur-3xl"></div>
+      
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-16 fade-up">
+           <h2 class="text-4xl md:text-5xl font-bold font-heading text-white mb-4">What Our Travelers Say</h2>
+           <p class="text-white/70 text-lg">Real stories from our beloved clients</p>
+        </div>
+
+        <div class="relative h-[350px] md:h-[300px] w-full max-w-4xl mx-auto">
+          <div id="testimonial-container" class="w-full h-full relative">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div id="testimonial-dots" class="flex justify-center gap-2 mt-8 z-20 relative">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Travel Gallery -->
+    <section class="py-24 relative overflow-hidden">
+      <!-- Natural dark parallax background -->
+      <div class="absolute inset-0 z-0 bg-fixed bg-cover bg-center" 
+           style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1920&q=80');">
+        <div class="absolute inset-0 bg-black/40"></div>
+      </div>
+      
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-16 fade-up">
+           <h2 class="text-4xl md:text-5xl font-bold font-heading text-white mb-4">Travel Gallery</h2>
+           <p class="text-white/80 text-lg border-b-2 border-[var(--accent)] inline-block pb-2">Glimpses of beautiful memories from South India</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 auto-rows-[300px]">
+          <!-- Coorg -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-lg fade-up bg-dest-coorg">
+            <img src="https://images.unsplash.com/photo-1596700021671-897b20eb38eb?auto=format&fit=crop&w=800&q=80" alt="Coorg" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://loremflickr.com/800/600/coorg'; this.parentElement.classList.add('bg-dest-coorg');">
+            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <span class="text-white font-heading font-bold text-2xl tracking-wider">Coorg</span>
+            </div>
+          </div>
+          <!-- Mysore -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-lg fade-up bg-dest-hampi">
+            <img src="https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=800&q=80" alt="Mysore" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.src='https://loremflickr.com/800/600/mysore'; this.parentElement.classList.add('bg-dest-hampi');">
+            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <span class="text-white font-heading font-bold text-2xl tracking-wider">Mysore</span>
+            </div>
+          </div>
+          <!-- Tamil Nadu -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-lg fade-up bg-dest-vibrant">
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7d74220?auto=format&fit=crop&w=800&q=80" alt="Tamil Nadu" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.parentElement.classList.add('bg-dest-vibrant'); this.style.opacity='0';">
+            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <span class="text-white font-heading font-bold text-2xl tracking-wider">Tamil Nadu</span>
+            </div>
+          </div>
+          <!-- Alleppey -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-lg fade-up lg:col-span-1 bg-dest-alleppey">
+            <img src="https://images.unsplash.com/photo-1589982840479-78836ecb2478?auto=format&fit=crop&w=800&q=80" alt="Alleppey" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.parentElement.classList.add('bg-dest-alleppey'); this.style.opacity='0';">
+            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <span class="text-white font-heading font-bold text-2xl tracking-wider">Alleppey</span>
+            </div>
+          </div>
+          <!-- Ooty -->
+          <div class="group relative rounded-2xl overflow-hidden shadow-lg fade-up lg:col-span-2 bg-dest-ooty">
+            <img src="https://images.unsplash.com/photo-1585250328906-8b9a17585da8?auto=format&fit=crop&w=1200&q=80" alt="Ooty" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" onerror="this.parentElement.classList.add('bg-dest-ooty'); this.style.opacity='0';">
+            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <span class="text-white font-heading font-bold text-2xl tracking-wider">Ooty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Blog (Static placeholders) -->
+    <section class="py-20 bg-[var(--bg)]">
+      <div class="max-w-7xl mx-auto px-6">
+         <div class="text-center mb-16 fade-up">
+           <h2 class="text-4xl md:text-5xl font-bold font-heading text-[var(--primary)] mb-4">Travel Updates & Tips</h2>
+           <p class="text-[var(--text-light)] text-lg">Read our latest insights</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+           <!-- Post 1 -->
+             <div class="rrm-card flex flex-col fade-up">
+               <img src="https://images.unsplash.com/photo-1549487961-46bbced9ea96?auto=format&fit=crop&w=600&q=400" class="h-48 w-full object-cover" alt="Post" onerror="this.src='https://loremflickr.com/600/400/nature'">
+              <div class="p-6 flex flex-col flex-grow">
+                <span class="bg-orange-100 text-[var(--accent)] text-xs font-bold px-3 py-1 rounded-full w-max mb-3">Guide</span>
+                <h3 class="font-bold font-heading text-xl mb-3 text-[var(--primary)]">Best Time to Visit Kabini</h3>
+                <p class="text-sm text-gray-600 mb-4 line-clamp-2">Discover the optimal seasons for tiger sightings and pleasant weather in Kabini.</p>
+                <div class="mt-auto flex justify-between items-center pt-4 border-t border-gray-100">
+                  <span class="text-xs text-gray-500">Oct 12, 2024</span>
+                 <a href="#" class="text-[var(--accent)] font-semibold text-sm hover:underline">Read More</a>
+               </div>
+             </div>
+           </div>
+           <!-- Post 2 -->
+            <div class="rrm-card flex flex-col fade-up">
+              <img src="https://images.unsplash.com/photo-1593693428517-aa63c2242136?auto=format&fit=crop&w=600&q=400" class="h-48 w-full object-cover" alt="Post" onerror="this.src='https://loremflickr.com/600/400/kerala'">
+             <div class="p-6 flex flex-col flex-grow">
+               <span class="bg-orange-100 text-[var(--accent)] text-xs font-bold px-3 py-1 rounded-full w-max mb-3">Tips</span>
+               <h3 class="font-bold font-heading text-xl mb-3 text-[var(--primary)]">Packing list for Kerala</h3>
+               <p class="text-sm text-gray-600 mb-4 line-clamp-2">Everything you need to pack for a week in God's Own Country, from beaches to hills.</p>
+               <div class="mt-auto flex justify-between items-center pt-4 border-t border-gray-100">
+                 <span class="text-xs text-gray-500">Oct 05, 2024</span>
+                 <a href="#" class="text-[var(--accent)] font-semibold text-sm hover:underline">Read More</a>
+               </div>
+             </div>
+           </div>
+           <!-- Post 3 -->
+            <div class="rrm-card flex flex-col fade-up">
+              <img src="https://images.unsplash.com/photo-1582510003544-4d00b7d74220?auto=format&fit=crop&w=600&q=400" class="h-48 w-full object-cover" alt="Post" onerror="this.src='https://loremflickr.com/600/400/temple'">
+             <div class="p-6 flex flex-col flex-grow">
+               <span class="bg-orange-100 text-[var(--accent)] text-xs font-bold px-3 py-1 rounded-full w-max mb-3">Culture</span>
+               <h3 class="font-bold font-heading text-xl mb-3 text-[var(--primary)]">Temples of Tamil Nadu</h3>
+               <p class="text-sm text-gray-600 mb-4 line-clamp-2">A deep dive into the magnificent Dravidian architecture of Madurai and Thanjavur.</p>
+               <div class="mt-auto flex justify-between items-center pt-4 border-t border-gray-100">
+                 <span class="text-xs text-gray-500">Sep 28, 2024</span>
+                 <a href="#" class="text-[var(--accent)] font-semibold text-sm hover:underline">Read More</a>
+               </div>
+             </div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-root"></div>
+
+  <!-- Load Data/Components/Init -->
+  <script src="data/tourPackages.js?v=6"></script>
+  <script src="components/navbar.js?v=6"></script>
+  <script src="components/footer.js?v=6"></script>
+  <script src="components/button.js?v=6"></script>
+  <script src="components/tourCard.js?v=6"></script>
+  <script src="components/featureCard.js?v=6"></script>
+  <script src="components/testimonialCard.js?v=6"></script>
+  <script src="components/whatsappButton.js?v=6"></script>
+  <script src="main.js?v=6"></script>
+  <script src="home-init.js?v=6"></script>
+</body>
+</html>

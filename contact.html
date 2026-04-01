@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | RRM Holidays</title>
+  <meta name="description" content="Get in touch to plan your next adventure in South India.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="main.css">
+  <script src="js/imgReliability.js"></script>
+</head>
+<body class="page-transition min-h-screen flex flex-col">
+  <div id="navbar-root"></div>
+  <main class="flex-grow">
+
+    <!-- Hero -->
+    <div id="contact-hero-root"></div>
+
+    <!-- Contact Section -->
+    <section class="py-24 md:py-32 relative overflow-hidden">
+      <!-- Nature Background Layer: Vibrant Hill Station Sunrise -->
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1543731068-7e0f5beff43a?auto=format&fit=crop&w=1600&q=80" alt="Nature Backdrop" class="w-full h-full object-cover" onerror="this.src='https://loremflickr.com/1600/900/nature'">
+        <div class="absolute inset-0 bg-gradient-to-br from-[#0F172A] to-[#1E293B] opacity-60 backdrop-blur-[2px]"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
+        
+        <!-- Left: Form -->
+        <div id="contact-form-root" class="w-full fade-up"></div>
+
+        <!-- Right: Info -->
+        <div class="flex flex-col fade-up" style="transition-delay: 100ms">
+          <h3 class="text-3xl font-bold font-heading text-white mb-8">Reach Out To Us</h3>
+          
+          <div class="space-y-6 mb-12">
+            <!-- Phone -->
+            <div class="flex items-start gap-4 p-5 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/30 shadow-2xl transition-all hover:-translate-y-1 cursor-pointer" onclick="window.open('tel:+919000000000')">
+               <div class="w-12 h-12 bg-orange-500/20 text-[var(--accent)] rounded-lg flex items-center justify-center text-xl flex-shrink-0">📞</div>
+               <div>
+                  <h4 class="font-bold text-white/90 text-sm mb-1 uppercase tracking-wider">Phone</h4>
+                  <p class="text-white text-lg font-medium">+91 90000 00000</p>
+                  <p class="text-xs text-white/60 mt-1">Mon-Sat, 9AM to 7PM</p>
+               </div>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-start gap-4 p-5 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/30 shadow-2xl transition-all hover:-translate-y-1 cursor-pointer" onclick="window.open('mailto:info@rrmholidays.com')">
+               <div class="w-12 h-12 bg-orange-500/20 text-[var(--accent)] rounded-lg flex items-center justify-center text-xl flex-shrink-0">✉️</div>
+               <div>
+                  <h4 class="font-bold text-white/90 text-sm mb-1 uppercase tracking-wider">Email</h4>
+                  <p class="text-white text-lg font-medium">info@rrmholidays.com</p>
+                  <p class="text-xs text-white/60 mt-1">We reply within 24 hours</p>
+               </div>
+            </div>
+
+            <!-- Address -->
+            <div class="flex items-start gap-4 p-5 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/30 shadow-2xl transition-all hover:-translate-y-1 cursor-pointer" onclick="window.open('https://maps.google.com')">
+               <div class="w-12 h-12 bg-orange-500/20 text-[var(--accent)] rounded-lg flex items-center justify-center text-xl flex-shrink-0">📍</div>
+               <div>
+                  <h4 class="font-bold text-white/90 text-sm mb-1 uppercase tracking-wider">Address</h4>
+                  <p class="text-white text-lg font-medium">Bangalore, Karnataka, India</p>
+                  <p class="text-xs text-white/60 mt-1">Main booking office</p>
+               </div>
+            </div>
+          </div>
+
+          <!-- Verified Image -->
+          <div class="flex-grow min-h-[300px] relative rounded-3xl overflow-hidden shadow-2xl group border border-white/20 bg-dest-munnar">
+            <img src="https://images.unsplash.com/photo-1590050752117-238cb0612b1b?auto=format&fit=crop&w=800&q=80" 
+                 alt="Beautiful South India" 
+                 class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                 onerror="this.src='https://loremflickr.com/800/800/south_india_nature'; this.parentElement.classList.add('bg-dest-munnar');">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
+  <div id="footer-root"></div>
+
+  <!-- Scripts -->
+  <script src="components/navbar.js?v=6"></script>
+  <script src="components/footer.js?v=6"></script>
+  <script src="components/button.js?v=6"></script>
+  <script src="components/heroSection.js?v=6"></script>
+  <script src="components/contactForm.js?v=6"></script>
+  <script src="components/whatsappButton.js?v=6"></script>
+  <script src="main.js?v=6"></script>
+  <script src="contact-init.js?v=6"></script>
+</body>
+</html>
