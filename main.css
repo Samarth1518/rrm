@@ -1,4 +1,4 @@
-/* main.css */
+﻿/* main.css */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
 :root {
@@ -67,7 +67,7 @@ html {
 }
 
 /* Responsive Containers */
-.rrm-container {
+.Hello-container {
   width: 100%;
   max-width: 1280px;
   margin-left: auto;
@@ -77,7 +77,7 @@ html {
 }
 
 @media (max-width: 640px) {
-  .rrm-container {
+  .Hello-container {
     padding-left: 1rem;
     padding-right: 1rem;
   }
@@ -110,7 +110,7 @@ html {
 .bg-dest-hampi { background: linear-gradient(135deg, #9a3412 0%, #c2410c 100%); } /* Sunset Stone Orange */
 .bg-dest-coorg { background: linear-gradient(135deg, #422006 0%, #713f12 100%); } /* Coffee Wood / Mist */
 .bg-dest-ooty { background: linear-gradient(135deg, #064e3b 0%, #065f46 100%); } /* Evergreen Pine */
-.bg-dest-vibrant { background: linear-gradient(135deg, #f97316 0%, #fb923c 100%); } /* RRM Vibrant Orange */
+.bg-dest-vibrant { background: linear-gradient(135deg, #f97316 0%, #fb923c 100%); } /* Hello Vibrant Orange */
 
 .section-overlay {
   background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 100%);
@@ -129,7 +129,7 @@ html {
 }
 
 /* Cards globally */
-.rrm-card {
+.Hello-card {
   background: var(--white);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-soft);
@@ -137,21 +137,21 @@ html {
   transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.rrm-card img {
+.Hello-card img {
   transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.rrm-card:hover {
+.Hello-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lift);
 }
 
-.rrm-card:hover img {
+.Hello-card:hover img {
   transform: scale(1.05);
 }
 
 /* Inputs */
-.rrm-input {
+.Hello-input {
   width: 100%;
   padding: 0.75rem 1rem;
   border-radius: 0.5rem;
@@ -162,13 +162,13 @@ html {
   color: var(--text-dark);
 }
 
-.rrm-input:focus {
+.Hello-input:focus {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 3px rgba(249,115,22,0.15);
 }
 
-.rrm-select {
+.Hello-select {
   appearance: none;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%2364748B'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
   background-repeat: no-repeat;
@@ -211,3 +211,4 @@ html {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--accent);
 }
+

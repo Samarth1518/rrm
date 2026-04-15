@@ -1,9 +1,9 @@
-document.addEventListener('DOMContentLoaded', () => {
+﻿document.addEventListener('DOMContentLoaded', () => {
   // Inject Hero
   const heroRoot = document.getElementById('about-hero-root');
   if (heroRoot) {
     heroRoot.innerHTML = HeroSection({
-      title: 'About RRM Holidays',
+      title: 'About Hello Holidays',
       subtitle: 'Passionate about South India travel since day one',
       bgImage: 'https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=1600&q=80'
     });
@@ -38,3 +38,4 @@ document.addEventListener('DOMContentLoaded', () => {
      aboutCtaNode.innerHTML = Button({ label: 'Book Now', variant: 'outline', href: 'https://wa.me/919000000000', className: '!border-white !text-white' });
   }
 });
+

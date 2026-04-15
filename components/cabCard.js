@@ -1,6 +1,6 @@
-function CabCard({ name, seats, type, description, price, image }) {
+﻿function CabCard({ name, seats, type, description, price, image }) {
   return `
-    <div class="rrm-card flex flex-col h-full bg-white">
+    <div class="Hello-card flex flex-col h-full bg-white">
       <div class="relative h-48 overflow-hidden bg-gray-100">
         <img src="${image}" alt="${name}" class="w-full h-full object-cover" 
              loading="lazy"
@@ -25,3 +25,4 @@ function CabCard({ name, seats, type, description, price, image }) {
     </div>
   `;
 }
+

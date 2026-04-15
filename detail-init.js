@@ -1,4 +1,4 @@
-// detail-init.js — Tour Package Detail Page Logic
+﻿// detail-init.js — Tour Package Detail Page Logic
 // Fixes race condition: waits for tourPackages data before rendering
 
 function initDetailPage() {
@@ -42,7 +42,7 @@ function initDetailPage() {
   }
 
   // Set page title dynamically
-  document.title = `${pkg.title} | RRM Holidays`;
+  document.title = `${pkg.title} | Hello Holidays`;
 
   // Inject Hero
   const heroRoot = document.getElementById('detail-hero-root');
@@ -165,3 +165,4 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 50);
   }
 });
+

@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+﻿document.addEventListener('DOMContentLoaded', () => {
   // Inject Hero
   const heroRoot = document.getElementById('contact-hero-root');
   if (heroRoot) {
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // Form Handlers
 window.handleContactSubmit = function(e) {
   e.preventDefault();
-  const form = document.getElementById('rrm-contact-form');
+  const form = document.getElementById('Hello-contact-form');
   const success = document.getElementById('contact-success');
   
   if (form && success) {
@@ -30,7 +30,7 @@ window.handleContactSubmit = function(e) {
 };
 
 window.resetContactForm = function() {
-  const form = document.getElementById('rrm-contact-form');
+  const form = document.getElementById('Hello-contact-form');
   const success = document.getElementById('contact-success');
   
   if (form && success) {
@@ -39,3 +39,4 @@ window.resetContactForm = function() {
     form.classList.remove('hidden');
   }
 };
+

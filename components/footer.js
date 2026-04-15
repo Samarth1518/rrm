@@ -1,4 +1,4 @@
-function Footer() {
+﻿function Footer() {
   return `
     <footer class="bg-[var(--primary)] pt-16 pb-8 border-t-[8px] border-[var(--accent)] text-white/80">
       <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 fade-up">
@@ -6,7 +6,7 @@ function Footer() {
         <!-- Brand Info -->
         <div>
           <a href="index.html" class="flex flex-col select-none mb-4">
-            <span class="text-3xl font-bold font-heading tracking-tight text-white"><span class="text-[var(--accent)]">RRM</span> Holidays</span>
+            <span class="text-3xl font-bold font-heading tracking-tight text-white"><span class="text-[var(--accent)]">Hello</span> Holidays</span>
           </a>
           <p class="text-sm leading-relaxed mb-6 max-w-sm">"Your trusted South India travel partner."<br/>Let's craft your perfect journey through the vibrant landscapes, rich culture, and serene backwaters of South India.</p>
           <div class="flex items-center gap-4">
@@ -19,7 +19,7 @@ function Footer() {
               <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
             </a>
             <!-- YouTube -->
-            <a href="https://youtube.com/@rrmholidays" target="_blank" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[var(--accent)] hover:text-white transition-all">
+            <a href="https://youtube.com/@helloholidays" target="_blank" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[var(--accent)] hover:text-white transition-all">
               <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.377.55a3.016 3.016 0 00-2.122 2.136C0 8.07 0 12 0 12s0 3.93.498 5.814a3.016 3.016 0 002.122 2.136C3.995 20.5 11.5 20.5 11.5 20.5s7.505 0 9.377-.55a3.016 3.016 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             </a>
             <!-- WhatsApp -->
@@ -65,7 +65,7 @@ function Footer() {
 
       <!-- Copyright -->
       <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between text-sm">
-        <p>© ${new Date().getFullYear()} RRM Holidays. All rights reserved.</p>
+        <p>© ${new Date().getFullYear()} Hello Holidays. All rights reserved.</p>
         <div class="mt-4 md:mt-0 flex gap-6">
           <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
           <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
@@ -74,3 +74,4 @@ function Footer() {
     </footer>
   `;
 }
+

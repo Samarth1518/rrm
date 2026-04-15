@@ -1,5 +1,5 @@
-/**
- * NUCLEAR Image Reliability System for RRM Holidays
+﻿/**
+ * NUCLEAR Image Reliability System for Hello Holidays
  * Handles image loading errors with a 4-tier fallback system.
  */
 (function() {
@@ -26,7 +26,7 @@
     const h = img.getAttribute('height') || 600;
     const seed = (img.alt || 'nature_travel').replace(/\s+/g, '_').toLowerCase();
 
-    console.warn(`[RRM-IMG] Error on attempt ${count + 1}: ${currentSrc} | seed: ${seed}`);
+    console.warn(`[Hello-IMG] Error on attempt ${count + 1}: ${currentSrc} | seed: ${seed}`);
 
     // Always strip problematic attributes on failure
     img.removeAttribute('crossorigin');
@@ -49,7 +49,7 @@
     img.parentElement.classList.add('bg-travel-gradient');
     
     // Look for a specific theme class in the parent to apply specific colors
-    const parent = img.closest('.rrm-card, .parallax-container');
+    const parent = img.closest('.Hello-card, .parallax-container');
     if (parent) {
       // Ensure it has some visual presence
       parent.style.minHeight = '250px';
@@ -128,3 +128,4 @@
     startObserver();
   }
 })();
+

@@ -1,4 +1,4 @@
-function BookingModal() {
+﻿function BookingModal() {
   return `
     <div id="booking-modal-overlay" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[9990] flex items-center justify-center p-4 transition-all duration-300 opacity-0 pointer-events-none" onclick="if(event.target === this) closeBookingModal()">
       <div id="booking-modal-content" class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl relative transition-all duration-300 scale-90 max-h-[90vh] overflow-y-auto">
@@ -11,16 +11,16 @@ function BookingModal() {
           <h3 class="text-2xl font-bold font-heading text-[var(--text-dark)] mb-2">Book Your Cab</h3>
           <p class="text-gray-600 mb-8 pb-4 border-b border-gray-100">Fill details and our team will confirm availability instantly.</p>
           
-          <form id="rrm-booking-form" onsubmit="handleBookingSubmit(event)">
+          <form id="Hello-booking-form" onsubmit="handleBookingSubmit(event)">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div>
                 <label class="block text-sm font-semibold text-gray-700 mb-2">Your Name *</label>
-                <input type="text" class="rrm-input" required placeholder="John Doe">
+                <input type="text" class="Hello-input" required placeholder="John Doe">
               </div>
               <div>
                 <label class="block text-sm font-semibold text-gray-700 mb-2">Phone Number *</label>
                 <div class="flex gap-2">
-                  <select name="country-code" class="rrm-input rrm-select w-28 bg-white border-gray-200 text-sm">
+                  <select name="country-code" class="Hello-input Hello-select w-28 bg-white border-gray-200 text-sm">
                     <option value="+91" selected>🇮🇳 +91</option>
                     <option value="+1">🇺🇸 +1</option>
                     <option value="+44">🇬🇧 +44</option>
@@ -29,7 +29,7 @@ function BookingModal() {
                     <option value="+968">🇴🇲 +968</option>
                     <option value="+966">🇸🇦 +966</option>
                   </select>
-                  <input type="tel" name="phone" class="rrm-input flex-1" required 
+                  <input type="tel" name="phone" class="Hello-input flex-1" required 
                          placeholder="10-digit number" 
                          maxlength="10" 
                          oninput="this.value = this.value.replace(/[^0-9]/g, '')">
@@ -40,22 +40,22 @@ function BookingModal() {
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
               <div>
                 <label class="block text-sm font-semibold text-gray-700 mb-2">Pickup Location *</label>
-                <input type="text" class="rrm-input" required placeholder="City or Address">
+                <input type="text" class="Hello-input" required placeholder="City or Address">
               </div>
               <div>
                 <label class="block text-sm font-semibold text-gray-700 mb-2">Drop Location *</label>
-                <input type="text" class="rrm-input" required placeholder="Destination or Airport">
+                <input type="text" class="Hello-input" required placeholder="Destination or Airport">
               </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
               <div>
                 <label class="block text-sm font-semibold text-gray-700 mb-2">Travel Date *</label>
-                <input type="date" class="rrm-input" required>
+                <input type="date" class="Hello-input" required>
               </div>
               <div>
                 <label class="block text-sm font-semibold text-gray-700 mb-2">Pickup Time *</label>
-                <input type="time" class="rrm-input" required>
+                <input type="time" class="Hello-input" required>
               </div>
             </div>
 
@@ -76,3 +76,4 @@ function BookingModal() {
     </div>
   `;
 }
+

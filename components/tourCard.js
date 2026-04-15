@@ -1,6 +1,6 @@
-const TourCard = (pkg) => {
+﻿const TourCard = (pkg) => {
   return `
-    <div class="rrm-card group flex-shrink-0 w-80 md:w-full fade-up ${pkg.themeClass || 'bg-dest-vibrant'}">
+    <div class="Hello-card group flex-shrink-0 w-80 md:w-full fade-up ${pkg.themeClass || 'bg-dest-vibrant'}">
       <div class="relative h-56 overflow-hidden">
         <img src="${pkg.image}" 
              alt="${pkg.title}" 
@@ -34,3 +34,4 @@ const TourCard = (pkg) => {
 if (typeof window !== 'undefined') {
   window.TourCard = TourCard;
 }
+

@@ -1,24 +1,24 @@
-function CustomPackageForm() {
+﻿function CustomPackageForm() {
   return `
     <div class="bg-gray-50 border border-gray-100 p-8 md:p-10 rounded-2xl md:w-full mt-12 mb-12" id="custom-form-container">
       <h3 class="text-2xl font-bold font-heading text-[var(--text-dark)] mb-2">Customize This Package</h3>
       <p class="text-gray-600 mb-8">Tell us your preferences and we'll craft the perfect itinerary.</p>
       
-      <form id="rrm-custom-form" onsubmit="handleCustomSubmit(event)">
+      <form id="Hello-custom-form" onsubmit="handleCustomSubmit(event)">
          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
           <div>
             <label class="block text-sm font-semibold text-gray-700 mb-2">Your Name *</label>
-            <input type="text" class="rrm-input" required placeholder="John Doe">
+            <input type="text" class="Hello-input" required placeholder="John Doe">
           </div>
           <div>
             <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label>
-            <input type="email" class="rrm-input" required placeholder="john@example.com">
+            <input type="email" class="Hello-input" required placeholder="john@example.com">
           </div>
         </div>
         <div class="mb-6">
           <label class="block text-sm font-semibold text-gray-700 mb-2">Phone Number *</label>
           <div class="flex gap-2">
-            <select name="country-code" class="rrm-input rrm-select w-28 bg-white border-gray-200 text-sm">
+            <select name="country-code" class="Hello-input Hello-select w-28 bg-white border-gray-200 text-sm">
               <option value="+91" selected>🇮🇳 +91</option>
               <option value="+1">🇺🇸 +1</option>
               <option value="+44">🇬🇧 +44</option>
@@ -27,7 +27,7 @@ function CustomPackageForm() {
               <option value="+968">🇴🇲 +968</option>
               <option value="+966">🇸🇦 +966</option>
             </select>
-            <input type="tel" name="phone" class="rrm-input flex-1" required 
+            <input type="tel" name="phone" class="Hello-input flex-1" required 
                    placeholder="10-digit number" 
                    maxlength="10" 
                    oninput="this.value = this.value.replace(/[^0-9]/g, '')">
@@ -35,7 +35,7 @@ function CustomPackageForm() {
         </div>
         <div class="mb-8">
           <label class="block text-sm font-semibold text-gray-700 mb-2">Message *</label>
-          <textarea class="rrm-input" rows="4" required placeholder="Mention customized dates, pax count, or special requests..."></textarea>
+          <textarea class="Hello-input" rows="4" required placeholder="Mention customized dates, pax count, or special requests..."></textarea>
         </div>
         ${Button({ label: 'Send Enquiry', variant: 'primary', type: 'submit' })}
       </form>
@@ -49,3 +49,4 @@ function CustomPackageForm() {
     </div>
   `;
 }
+

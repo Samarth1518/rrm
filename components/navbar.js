@@ -1,4 +1,4 @@
-function Navbar() {
+﻿function Navbar() {
   const currentPath = window.location.pathname.split('/').pop() || 'index.html';
 
   const links = [
@@ -27,7 +27,7 @@ function Navbar() {
         
         <!-- Logo -->
         <a href="index.html" class="flex flex-col select-none">
-          <span class="text-3xl font-bold font-heading tracking-tight text-[var(--primary)] whitespace-nowrap"><span class="text-[var(--accent)]">RRM</span> Holidays</span>
+          <span class="text-3xl font-bold font-heading tracking-tight text-[var(--primary)] whitespace-nowrap"><span class="text-[var(--accent)]">Hello</span> Holidays</span>
           <span class="text-[0.65rem] uppercase tracking-[0.2em] font-medium text-gray-500 -mt-1 drop-shadow-sm ml-1">South India Travels</span>
         </a>
 
@@ -57,3 +57,4 @@ function Navbar() {
     </div>
   `;
 }
+

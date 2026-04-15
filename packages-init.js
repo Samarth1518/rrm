@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+﻿document.addEventListener('DOMContentLoaded', () => {
   // Inject Hero
   const heroRoot = document.getElementById('packages-hero-root');
   if (heroRoot) {
@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
       
       // re-trigger animations
       setTimeout(() => {
-        grid.querySelectorAll('.rrm-card').forEach((el, i) => {
+        grid.querySelectorAll('.Hello-card').forEach((el, i) => {
            el.style.transitionDelay = `${i * 50}ms`;
            el.classList.add('visible');
         });
@@ -47,3 +47,4 @@ document.addEventListener('DOMContentLoaded', () => {
     renderPackages('all'); // initial render
   }
 });
+

@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+﻿document.addEventListener('DOMContentLoaded', () => {
   // Inject Hero
   const heroRoot = document.getElementById('cabs-hero-root');
   if (heroRoot) {
@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
        cabsGrid.innerHTML = activeData.map(c => CabCard(c)).join('');
        
        setTimeout(() => {
-          cabsGrid.querySelectorAll('.rrm-card').forEach((el, i) => {
+          cabsGrid.querySelectorAll('.Hello-card').forEach((el, i) => {
              el.style.transitionDelay = `${i * 50}ms`;
              el.classList.add('visible');
           });
@@ -94,7 +94,7 @@ window.closeBookingModal = function() {
           formContainer.classList.remove('hidden');
           success.classList.add('hidden');
           success.classList.remove('flex');
-          document.getElementById('rrm-booking-form').reset();
+          document.getElementById('Hello-booking-form').reset();
        }
      }, 300);
   }
@@ -111,3 +111,4 @@ window.handleBookingSubmit = function(e) {
      success.classList.add('flex', 'fade-up', 'visible');
   }
 };
+

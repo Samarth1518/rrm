@@ -1,4 +1,4 @@
-// main.js
+﻿// main.js
 document.addEventListener('DOMContentLoaded', () => {
   // Inject global components
   const navRoot = document.getElementById('navbar-root');
@@ -195,7 +195,7 @@ window.openBookingModal = () => {
 };
 
 window.resetCustomForm = () => {
-  const form = document.getElementById('rrm-custom-form');
+  const form = document.getElementById('Hello-custom-form');
   const success = document.getElementById('custom-success');
   if (form && success) {
     form.classList.remove('hidden');
@@ -220,7 +220,7 @@ window.handleContactSubmit = (e) => {
 };
 
 window.resetContactForm = () => {
-  const form = document.getElementById('rrm-contact-form');
+  const form = document.getElementById('Hello-contact-form');
   const success = document.getElementById('contact-success');
   if (form && success) {
     form.classList.remove('hidden');
@@ -228,3 +228,4 @@ window.resetContactForm = () => {
     form.reset();
   }
 };
+
